@@ -123,7 +123,7 @@
       "rows": [
         {
           "label": "OpenAI",
-          "value": "GPT-6.2 Astra · GPT-6.2 Sol · GPT-6.1 Terra · GPT-6 Luna"
+          "value": "GPT-6.3 Astra · GPT-6.2 Sol · GPT-6.1 Terra · GPT-6 Luna"
         },
         {
           "label": "Anthropic Claude",
@@ -131,7 +131,7 @@
         },
         {
           "label": "Google Gemini",
-          "value": "Gemini 4 Argon · 3.8 Flash · 3.5 Flash-Lite · 3.1 Pro"
+          "value": "Gemini 4 Carbon · 3.8 Flash · 3.5 Flash-Lite · 3.1 Pro"
         },
         {
           "label": "xAI Grok",
@@ -484,7 +484,7 @@
           "a": "기준금리와 환율 추이를 표로 정리했어요. 출처를 함께 표시합니다."
         },
         {
-          "model": "Gemini 4 Argon",
+          "model": "Gemini 4 Carbon",
           "vi": "2",
           "q": "이번 달 발주 현황을 사내 ERP에서 찾아줘",
           "tools": [
