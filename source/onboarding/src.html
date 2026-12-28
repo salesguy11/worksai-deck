@@ -58,6 +58,8 @@ section:not(.parch):not(.dark) .card{background:var(--parch)}
 .card ul,.plain{padding-left:1.1em;margin-top:12px}.card li,.plain li{margin:6px 0}
 .flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:f}
 .flow li{border-top:2px solid var(--blue);padding-top:16px}
+.dark .flow li{border-top-color:var(--sky)}.dark .flow p{color:#d2d2d7!important}
+.dark .card li,.dark .org p{color:#d2d2d7}.dark .org .orgmsg{color:#f5f5f7}
 .flow p{color:var(--sub);font-size:16px;margin-top:6px}
 
 .mailbox{margin-top:20px}
@@ -161,83 +163,102 @@ nav b{margin-right:10px}
 </head>
 <body>
 <nav aria-label="목차"><div class="wrap"><b>웍스AI 도입 가이드</b>
-<a href="#contract">계약</a><a href="#billing">결제</a><a href="#org">사용자와 조직도</a><a href="#open">오픈 준비</a><a href="#security">보안 검토</a><a href="#library">자료</a><a href="#faq">자주 묻는 질문</a></div></nav>
+<a href="#contract">계약</a><a href="#billing">요금</a><a href="#org">직원 등록</a><a href="#open">사용 시작</a><a href="#security">보안</a><a href="#library">매뉴얼</a><a href="#faq">자주 묻는 질문</a></div></nav>
 
 <main>
 <section class="hero"><div class="wrap">
 <h1>웍스AI 계약 및 도입 절차</h1>
-<p class="lead">기업용 전사 AI 포털 웍스AI를 정식으로 도입하는 고객사를 위한 안내입니다. 계약부터 전사 오픈까지 네 단계로 진행합니다.</p>
-<div class="cta"><a class="pill" href="#contract">절차 보기</a><a class="pill ghost" href="#open">체크리스트로 이동</a></div>
+<p class="lead">기업용 전사 AI 포털 웍스AI를 도입하는 고객사를 위한 안내입니다. 계약은 LS ITC와 진행하며, 아래 순서대로 따라오시면 됩니다.</p>
+<div class="cta"><a class="pill" href="#contract">1단계부터 보기</a><a class="pill ghost" href="#open">할 일 목록 보기</a></div>
 <ol class="steps">
-<li><div class="n"><span>1단계</span><span class="req">필수</span></div><h3><a href="#contract">계약 체결</a></h3><p>계약서 초안을 검토하고 사업자등록증을 주고받습니다.</p></li>
-<li><div class="n"><span>2단계</span><span class="req">필수</span></div><h3><a href="#billing">결제 방식 확인</a></h3><p>쓴 만큼 다음 달에 청구됩니다. 초기 세팅비는 면제입니다.</p></li>
-<li><div class="n"><span>3단계</span><span>조직도 연동은 선택</span></div><h3><a href="#org">사용자 등록</a></h3><p>직원을 초대하고 사용 한도를 정합니다. 조직도는 나중에 연동해도 됩니다.</p></li>
-<li><div class="n"><span>4단계</span><span class="req">필수</span></div><h3><a href="#open">전사 오픈</a></h3><p>사내 이용 기준을 알리고 교육과 함께 시작합니다.</p></li>
+<li><div class="n"><span>1단계</span></div><h3><a href="#contract">계약하기</a></h3><p>계약서를 확인하고 사업자등록증을 보내 주세요.</p></li>
+<li><div class="n"><span>2단계</span></div><h3><a href="#billing">요금 확인하기</a></h3><p>쓴 만큼 다음 달에 냅니다. 초기 세팅비는 없습니다.</p></li>
+<li><div class="n"><span>3단계</span></div><h3><a href="#org">직원 등록하기</a></h3><p>사용 한도를 정하고 직원을 초대합니다.</p></li>
+<li><div class="n"><span>4단계</span></div><h3><a href="#open">사용 시작하기</a></h3><p>사내 이용 규칙을 알리고 전 직원이 쓰기 시작합니다.</p></li>
 </ol>
 </div></section>
 
 <section id="contract" class="parch"><div class="wrap">
-<h2>1단계. 계약 체결</h2>
-<p class="lead">안내 메일에 첨부한 계약서 초안을 바탕으로 세부 내용을 조정해 체결합니다. 수정이 필요한 조항은 편하게 말씀해 주세요.</p>
+<h2>1단계. 계약하기</h2>
+<p class="lead">메일로 보내 드린 계약서 초안을 확인해 주세요. 바꾸고 싶은 내용이 있으면 편하게 말씀해 주세요.</p>
 <ol class="flow mt">
-<li><h3>초안 검토</h3><p>법무, 구매, 보안 담당 부서가 계약서 초안을 함께 확인합니다.</p></li>
-<li><h3>의견 회신</h3><p>수정 의견과 귀사의 사업자등록증을 메일로 보내 주세요.</p></li>
-<li><h3>계약 체결</h3><p>의견을 반영한 최종본으로 계약을 체결합니다.</p></li>
+<li><h3>계약서 확인</h3><p>법무, 구매, 보안 담당자와 함께 계약서 초안을 읽어 봅니다.</p></li>
+<li><h3>답장 보내기</h3><p>바꿀 내용과 귀사의 사업자등록증을 메일로 보내 주세요.</p></li>
+<li><h3>계약 완료</h3><p>의견을 반영한 최종 계약서로 계약합니다.</p></li>
 </ol>
 <div class="cols2 mt">
-<div class="card"><h3>LS ITC가 보내 드리는 서류</h3><ul><li>표준 계약서 초안</li><li>LS ITC 사업자등록증</li><li>LS ITC 통장 사본</li></ul><p class="small mt-s">세 서류는 안내 메일에 첨부되어 있습니다. 이 페이지에서는 내려받을 수 없습니다.</p></div>
-<div class="card"><h3>귀사에서 보내 주실 서류</h3><ul><li>계약서 검토 의견</li><li>귀사 사업자등록증</li></ul><p class="small mt-s">개인정보 처리위탁처럼 추가로 필요한 조항이 있으면 검토 의견에 함께 적어 주세요.</p></div>
+<div class="card"><h3>LS ITC가 드리는 서류</h3><ul><li>계약서 초안</li><li>LS ITC 사업자등록증</li><li>LS ITC 통장 사본</li></ul><p class="small mt-s">세 서류는 메일에 첨부되어 있습니다.</p></div>
+<div class="card"><h3>귀사가 보내 주실 것</h3><ul><li>계약서에서 바꾸고 싶은 내용</li><li>귀사 사업자등록증</li></ul><p class="small mt-s">바꿀 내용이 없으면 "없음"이라고 적어 주세요.</p></div>
 </div>
-<div class="card mailbox"><div class="top"><h3>회신 메일 양식</h3><button class="pill ghost" id="copy" type="button">양식 복사</button></div>
-<pre id="mail">제목: [회사명] 웍스AI 도입 진행 회신
+<div class="card mailbox"><h3>계약서에서 이 네 가지를 확인해 보세요</h3>
+<ul><li><b>요금:</b> 언제 청구되고 어떻게 내는지</li><li><b>계약 기간:</b> 언제까지이고, 그만둘 때는 어떻게 하는지</li><li><b>개인정보:</b> 직원 정보를 누가 어떻게 관리하는지</li><li><b>장애:</b> 서비스에 문제가 생기면 어떻게 대응하는지</li></ul>
+<p class="small mt-s">궁금하거나 추가하고 싶은 내용이 있으면 답장에 함께 적어 주세요.</p></div>
+<div class="card mailbox"><div class="top"><h3>답장할 때 이 양식을 쓰세요</h3><button class="pill ghost" id="copy" type="button">양식 복사</button></div>
+<pre id="mail">제목: [회사명] 웍스AI 도입 회신
 
 안녕하세요. [회사명] [이름]입니다.
-웍스AI 도입 관련하여 아래와 같이 회신드립니다.
+웍스AI 도입 관련 내용을 보내 드립니다.
 
-1. 계약서 검토 의견: (없음 / 수정 요청 조항과 내용)
+1. 계약서에서 바꿀 내용: (없음 / 바꿀 내용)
 2. 사업자등록증: 첨부
-3. 세금계산서 수신 이메일:
-4. 이용 시작 희망일:
-5. 예상 사용자 수:
-6. 사용할 부가서비스: (없음 / 서비스 이름)
-7. 조직도 연동: (도입 시 함께 / 도입 후 검토)
+3. 세금계산서 받을 이메일:
+4. 사용을 시작하고 싶은 날짜:
+5. 사용할 직원 수:
+6. 추가할 유료 기능: (없음 / 기능 이름)
+7. 조직도 연동: (지금 함께 / 나중에)
 
 감사합니다.</pre></div>
 </div></section>
 
 <section id="billing"><div class="wrap">
-<h2>2단계. 결제 방식 확인</h2>
-<p class="lead">웍스AI는 사용한 만큼 내는 종량제입니다. 한 달 사용 내역을 다음 달 중순에 보내 드리고, 확인하신 뒤 세금계산서를 발행합니다.</p>
+<h2>2단계. 요금 확인하기</h2>
+<p class="lead">웍스AI는 쓴 만큼만 냅니다. 이번 달에 쓴 요금은 다음 달 중순에 알려 드립니다.</p>
 <ol class="time mt">
-<li><div class="when">11월</div><p>직원들이 웍스AI를 사용합니다.</p></li>
-<li><div class="when">12월 중순</div><p>11월 사용 내역이 담긴 청구서를 받습니다. 부가서비스 비용도 합산됩니다.</p></li>
-<li><div class="when">청구서 확인</div><p>내역을 보고 이상이 있는지 알려 주세요.</p></li>
-<li><div class="when">세금계산서 발행</div><p>이상이 없으면 발행합니다. 통장 사본의 계좌로 입금해 주세요.</p></li>
+<li><div class="when">11월에 사용</div><p>직원들이 웍스AI를 씁니다.</p></li>
+<li><div class="when">12월 중순에 청구서</div><p>11월에 쓴 요금과 추가 기능 요금을 함께 알려 드립니다.</p></li>
+<li><div class="when">금액 확인</div><p>청구서를 보고 맞는지 알려 주세요.</p></li>
+<li><div class="when">세금계산서와 입금</div><p>세금계산서를 보내 드리면 통장 사본에 있는 계좌로 입금해 주세요.</p></li>
 </ol>
-<div class="card" style="margin-top:44px"><h3>초기 세팅비 30만 원은 면제됩니다</h3><p style="margin-top:8px">LS ITC를 통해 계약하는 고객사에는 세팅비를 청구하지 않습니다. 공식 요금표에 안내된 최초 1회 세팅비는 적용되지 않으니, 실제 사용료와 선택한 부가서비스 비용만 예산에 반영해 주세요.</p>
-<p class="mt-s">AI 모델별 단가는 <a href="https://docs.wrks.ai/pricing" target="_blank" rel="noopener">종량제 요금표</a>에서 확인할 수 있습니다.</p></div>
+<div class="card" style="margin-top:44px"><h3>초기 세팅비 30만 원은 받지 않습니다</h3><p style="margin-top:8px">웍스AI 공식 요금표에는 처음 한 번 내는 세팅비 30만 원이 있습니다. LS ITC와 계약하면 이 비용이 면제됩니다.</p>
+<p class="mt-s">AI 종류마다 요금이 다릅니다. 자세한 금액은 <a href="https://docs.wrks.ai/pricing" target="_blank" rel="noopener">공식 요금표</a>에서 볼 수 있습니다.</p></div>
 
-<div class="calc mt" style="margin-top:72px">
-<h3 style="font-size:26px">필요한 부가서비스만 골라 보세요</h3>
-<p style="color:var(--sub);margin:8px 0 24px">부가서비스는 켜 둔 날만 비용이 붙습니다. 항목을 선택하면 30일 기준 예상 금액을 계산합니다.</p>
-<div class="calcbar"><label>등록 사용자 수 <select id="tier"><option value="a">1,000명 미만</option><option value="b">1,000명~2,000명</option></select></label></div>
-<table><thead><tr><th>부가서비스</th><th class="num">하루 요금</th></tr></thead><tbody id="addons">
-<tr data-a="8000" data-b="8000"><td><label><input type="checkbox"><span><b>이용 기록</b><span>로그인, 권한 변경, 파일명 등의 기록을 남깁니다. 감사 대응이 필요한 회사에 맞습니다.</span></span></label></td><td class="num"></td></tr>
-<tr data-a="3000" data-b="3000"><td><label><input type="checkbox"><span><b>접속 통제</b><span>허용한 IP에서만 접속하게 하거나 사외 데스크톱 접속을 막습니다.</span></span></label></td><td class="num"></td></tr>
-<tr data-a="5000" data-b="5000"><td><label><input type="checkbox"><span><b>대화와 파일 자동 삭제</b><span>마지막 대화 이후 정한 기간이 지나면 대화와 첨부파일을 지웁니다.</span></span></label></td><td class="num"></td></tr>
-<tr data-a="10000" data-b="16000"><td><label><input type="checkbox"><span><b>코어핀 AI 슈퍼 가드레일</b><span>개인정보, 문서보안, 유해발화, 정신건강 필터 4종을 함께 적용합니다.</span></span></label></td><td class="num"></td></tr>
-<tr data-a="4000" data-b="7000"><td><label><input type="checkbox"><span><b>코어핀 한국형 통합 문서 파서</b><span>스캔 문서와 이미지 PDF의 글자를 읽어 텍스트로 바꿉니다.</span></span></label></td><td class="num"></td></tr>
+<div class="calc" style="margin-top:72px">
+<h3 style="font-size:26px">필요하면 유료 기능을 추가할 수 있습니다</h3>
+<p style="color:var(--sub);margin:8px 0 24px">꼭 필요한 것만 고르세요. 켜 둔 날만 요금이 붙습니다. 항목을 누르면 30일 요금을 계산해 드립니다.</p>
+<div class="calcbar"><label>등록할 직원 수 <select id="tier"><option value="a">1,000명 미만</option><option value="b">1,000명~2,000명</option></select></label></div>
+<table><thead><tr><th>추가 기능</th><th class="num">하루 요금</th></tr></thead><tbody id="addons">
+<tr data-a="8000" data-b="8000"><td><label><input type="checkbox"><span><b>이용 기록</b><span>누가 언제 로그인하고 무엇을 바꿨는지 기록으로 남깁니다.</span></span></label></td><td class="num"></td></tr>
+<tr data-a="3000" data-b="3000"><td><label><input type="checkbox"><span><b>접속 통제</b><span>회사 안에서만 접속하게 하는 등 접속할 수 있는 곳을 제한합니다.</span></span></label></td><td class="num"></td></tr>
+<tr data-a="5000" data-b="5000"><td><label><input type="checkbox"><span><b>대화와 파일 자동 삭제</b><span>정한 기간이 지나면 대화와 첨부파일을 자동으로 지웁니다.</span></span></label></td><td class="num"></td></tr>
+<tr data-a="10000" data-b="16000"><td><label><input type="checkbox"><span><b>코어핀 AI 슈퍼 가드레일</b><span>개인정보, 보안 문서, 유해한 표현을 더 꼼꼼하게 걸러 냅니다.</span></span></label></td><td class="num"></td></tr>
+<tr data-a="4000" data-b="7000"><td><label><input type="checkbox"><span><b>코어핀 한국형 통합 문서 파서</b><span>스캔한 문서나 사진 속 글자를 AI가 읽을 수 있게 바꿉니다.</span></span></label></td><td class="num"></td></tr>
 </tbody></table>
-<div class="total"><span>30일 예상 금액 <span class="small">(부가세 별도, AI 사용료 제외)</span></span><output id="sum" aria-live="polite">0원</output></div>
-<p class="small mt-s">2026년 12월 28일 공식 요금표 기준입니다. 2,000명을 넘는 경우와 최신 요금은 <a href="https://docs.wrks.ai/pricing/add-on-services" target="_blank" rel="noopener">부가서비스 요금표</a>를 확인해 주세요. 접속 통제에서 허용 IP를 등록할 때는 관리자의 현재 IP를 먼저 넣어야 합니다. 최고 관리자도 등록되지 않은 IP에서는 접속이 차단됩니다.</p>
+<div class="total"><span>30일 예상 요금 <span class="small">(부가세 별도, AI 사용 요금은 따로 계산)</span></span><output id="sum" aria-live="polite">0원</output></div>
+<p class="small mt-s">2026년 12월 28일 공식 요금 기준입니다. 직원이 2,000명을 넘거나 최신 요금이 궁금하면 <a href="https://docs.wrks.ai/pricing/add-on-services" target="_blank" rel="noopener">추가 기능 요금표</a>를 확인해 주세요.</p>
 </div>
 </div></section>
 
 <section id="org" class="dark"><div class="wrap">
-<h2>3단계. 사용자 등록과 조직도</h2>
-<p class="lead">조직도 연동은 필수가 아닙니다. 먼저 직원을 초대해 시작하고, 부서 단위 공유가 필요할 때 연동해도 됩니다.</p>
-<div class="org">
-<div><h3>조직도를 연동하면 이렇게 공유됩니다</h3><p>조직을 하나 눌러 보세요. 그 조직에 공유한 AI 에이전트를 누가 쓸 수 있는지 표시됩니다.</p></div>
+<h2>3단계. 직원 등록하기</h2>
+<p class="lead">먼저 사용 한도를 정하고, 그다음 직원을 초대하세요. 조직도 연동은 나중에 해도 됩니다.</p>
+<div class="cols2" style="margin-top:44px">
+<div class="card"><h3>먼저, 사용 한도 정하기</h3><p>한도를 정해 두면 예상보다 요금이 많이 나오는 일을 줄일 수 있습니다. 회사 전체 한도와 직원 한 명당 한도를 함께 정하세요.</p>
+<ul><li>메뉴 위치: 관리자 &gt; 조직 관리 &gt; 워크스페이스 관리</li><li>0을 넣으면 한도가 없다는 뜻입니다</li></ul>
+<p class="mt-s"><a href="https://docs.wrks.ai/admin-guide/admin-org/workspaces" target="_blank" rel="noopener">한도 정하는 방법</a></p></div>
+<div class="card"><h3>그다음, 직원 초대하기</h3><p>한 명씩 초대하거나, 엑셀에서 만든 명단 파일(CSV)로 여러 명을 한 번에 초대합니다.</p>
+<ul><li>메뉴 위치: 관리자 &gt; 사용자 관리 &gt; 사용자 신규 초대</li><li>부서도 넣으려면 부서를 먼저 등록하세요</li></ul>
+<p class="mt-s"><a href="https://docs.wrks.ai/admin-guide/basic/invite-members" target="_blank" rel="noopener">직원 초대하는 방법</a></p></div>
+</div>
+<h3 class="mt">초대받은 직원은 이렇게 가입합니다</h3>
+<ol class="flow mt-s">
+<li><h3>초대 메일 열기</h3><p>메일에서 가입 버튼을 누릅니다. 메일이 없으면 스팸함을 확인합니다.</p></li>
+<li><h3>정보 입력하기</h3><p>초대받은 회사 이메일과 비밀번호를 넣고 약관에 동의합니다.</p></li>
+<li><h3>이메일 인증하기</h3><p>인증 메일의 버튼을 누르면 회사 계정으로 자동 연결됩니다.</p></li>
+</ol>
+<p class="small mt-s">가입 중에 회사 계정을 새로 만들라는 화면이 나오면 만들지 말고 관리자에게 초대를 요청해 주세요.</p>
+
+<div class="org" style="margin-top:80px">
+<div><h3 style="font-size:26px">조직도 연동은 선택입니다</h3><p>조직도를 연동하면 부서 단위로 AI 에이전트를 나눠 쓸 수 있습니다. AI 에이전트는 정해 둔 업무를 도와주는 AI 도우미입니다. 아래에서 조직을 하나 눌러 보세요.</p></div>
 <ul class="tree" id="tree">
 <li><button type="button">생산본부</button><ul><li><button type="button">제조사업실</button><ul>
 <li><button type="button">생산팀</button><ul><li><button type="button">가공파트</button></li><li><button type="button">조립파트</button></li></ul></li>
@@ -246,106 +267,106 @@ nav b{margin-right:10px}
 </ul>
 <p class="orgmsg" id="orgmsg" aria-live="polite"></p>
 </div>
-<div class="cols2">
-<div class="card"><h3>연동 없이 시작하기</h3><p>관리자 화면에서 직원을 한 명씩 초대하거나 CSV 파일로 한 번에 초대합니다. 부서도 CSV로 등록할 수 있습니다.</p>
-<ul><li>부서 파일 필수 항목: 부서코드, 부서명, 상위부서코드</li><li>부서를 먼저 등록한 뒤 직원에게 부서코드를 넣습니다</li></ul>
-<p class="mt-s"><a href="https://docs.wrks.ai/admin-guide/basic/invite-members" target="_blank" rel="noopener">직원 초대 방법</a></p></div>
-<div class="card"><h3>API로 자동 연동하기</h3><p>귀사 시스템이 웍스AI로 조직도 정보를 보내는 방식입니다. 변경 내용을 자동 반영하려면 매일 정해진 시간에 보내도록 설정해 주세요.</p>
-<ul><li>귀사 시스템 쪽 개발이 필요합니다</li><li>연동에 쓸 API 키는 관리자 화면에서 발급합니다</li></ul>
-<p class="mt-s"><a href="https://wrks.ai/ko/docs/departments" target="_blank" rel="noopener">조직도 연동 API 문서</a></p></div>
+<div class="cols2" style="margin-top:36px">
+<div class="card"><h3>파일로 등록하기</h3><p>개발 없이 부서 명단 파일(CSV)을 올리는 방법입니다. 조직이 바뀌면 파일을 다시 올립니다.</p>
+<p class="mt-s"><a href="https://docs.wrks.ai/admin-guide/integrations/org-integration" target="_blank" rel="noopener">조직도 등록 안내</a></p></div>
+<div class="card"><h3>자동으로 연동하기</h3><p>귀사 시스템이 매일 정해진 시간에 조직도를 웍스AI로 보내는 방법입니다. 귀사 IT 담당자의 개발이 필요합니다.</p>
+<p class="mt-s"><a href="https://wrks.ai/ko/docs/departments" target="_blank" rel="noopener">개발자용 연동 문서</a></p></div>
 </div>
-<div class="mt"><h3>직원을 초대하기 전에 사용 한도부터 정하세요</h3><p>종량제이므로 한도를 먼저 걸어 두면 예산 안에서 시작할 수 있습니다. 관리자 화면의 조직 관리, 워크스페이스 관리에서 월 전체 한도와 월 사용자별 한도를 함께 설정합니다. 0은 무제한이라는 뜻입니다.</p>
-<p class="mt-s"><a href="https://docs.wrks.ai/admin-guide/admin-org/workspaces" target="_blank" rel="noopener">한도 설정 방법</a></p></div>
 </div></section>
 
 <section id="open" class="parch"><div class="wrap">
-<h2>4단계. 전사 오픈 준비</h2>
-<p class="lead">오픈 전에 끝낼 일을 담당별로 나눴습니다. 표시한 내용은 지금 쓰는 브라우저에만 저장됩니다.</p>
+<h2>4단계. 사용 시작하기</h2>
+<p class="lead">시작하기 전에 할 일을 담당자별로 정리했습니다. 끝낸 일은 눌러서 표시하세요. 표시는 지금 쓰는 브라우저에만 저장됩니다.</p>
 <div class="chead mt"><span class="count" id="count" aria-live="polite"></span><button class="link" type="button" id="reset">표시 모두 지우기</button></div>
 <div class="checks" id="checks">
-<div class="card"><h3>구매, 법무</h3><ul>
-<li><label><input type="checkbox"><span>계약서 초안 검토 의견 회신</span></label></li>
-<li><label><input type="checkbox"><span>사업자등록증 회신</span></label></li>
-<li><label><input type="checkbox"><span>계약 체결</span></label></li></ul></div>
-<div class="card"><h3>재무</h3><ul>
-<li><label><input type="checkbox"><span>매월 청구서를 확인할 담당자 지정</span></label></li>
-<li><label><input type="checkbox"><span>세금계산서 수신 이메일 전달</span></label></li>
-<li><label><input type="checkbox"><span>월 예산과 사용자별 한도 금액 결정</span></label></li></ul></div>
-<div class="card"><h3>IT, 보안</h3><ul>
-<li><label><input type="checkbox"><span>최고 관리자 지정</span></label></li>
-<li><label><input type="checkbox"><span>워크스페이스 월 한도 설정</span></label></li>
-<li><label><input type="checkbox"><span>직원이 쓸 수 있는 AI 모델 범위 설정</span></label></li>
-<li><label><input type="checkbox"><span>개인정보 필터와 금칙어 설정</span></label></li>
-<li><label><input type="checkbox"><span>사용할 부가서비스 결정</span></label></li>
-<li><label><input type="checkbox"><span>직원 초대</span></label></li></ul></div>
-<div class="card"><h3>인사, 현업 부서</h3><ul>
-<li><label><input type="checkbox"><span>AI에 입력하면 안 되는 정보 기준 공지</span></label></li>
-<li><label><input type="checkbox"><span>사람이 반드시 검토할 업무 지정(대외 발송, 계약 검토, 인사 평가 등)</span></label></li>
-<li><label><input type="checkbox"><span>개인정보 수집 및 이용 동의 절차 검토</span></label></li>
-<li><label><input type="checkbox"><span>잘못 입력했을 때 신고할 창구 안내</span></label></li>
-<li><label><input type="checkbox"><span>사용자 교육 일정 확정</span></label></li></ul></div>
+<div class="card"><h3>구매, 법무 담당자</h3><ul>
+<li><label><input type="checkbox"><span>계약서 확인하고 의견 보내기</span></label></li>
+<li><label><input type="checkbox"><span>사업자등록증 보내기</span></label></li>
+<li><label><input type="checkbox"><span>계약 완료하기</span></label></li></ul></div>
+<div class="card"><h3>재무 담당자</h3><ul>
+<li><label><input type="checkbox"><span>매달 청구서를 확인할 사람 정하기</span></label></li>
+<li><label><input type="checkbox"><span>세금계산서 받을 이메일 알려 주기</span></label></li>
+<li><label><input type="checkbox"><span>한 달 예산과 직원별 한도 금액 정하기</span></label></li></ul></div>
+<div class="card"><h3>IT, 보안 담당자</h3><ul>
+<li><label><input type="checkbox"><span>웍스AI를 관리할 최고 관리자 정하기</span></label></li>
+<li><label><input type="checkbox"><span>사용 한도 설정하기</span></label></li>
+<li><label><input type="checkbox"><span>직원이 쓸 수 있는 AI 종류 정하기</span></label></li>
+<li><label><input type="checkbox"><span>개인정보 필터와 금지어 설정하기</span></label></li>
+<li><label><input type="checkbox"><span>추가할 유료 기능 정하기</span></label></li>
+<li><label><input type="checkbox"><span>직원 초대하기</span></label></li></ul></div>
+<div class="card"><h3>인사, 현업 담당자</h3><ul>
+<li><label><input type="checkbox"><span>AI에 넣으면 안 되는 정보 알리기</span></label></li>
+<li><label><input type="checkbox"><span>회사가 이용 기록을 볼 수 있다는 점 알리기</span></label></li>
+<li><label><input type="checkbox"><span>직원 개인정보 동의가 필요한지 확인하기</span></label></li>
+<li><label><input type="checkbox"><span>사람이 꼭 다시 확인할 업무 정하기(예: 외부 발송, 계약, 인사 평가)</span></label></li>
+<li><label><input type="checkbox"><span>잘못 입력했을 때 알릴 곳 정하기</span></label></li>
+<li><label><input type="checkbox"><span>직원 교육 날짜 정하기</span></label></li></ul></div>
 </div>
+<p class="small mt-s">LS ITC도 웍스AI를 도입할 때 직원에게 개인정보 수집 및 이용 동의서를 받았습니다. 참고가 필요하시면 문의해 주세요.</p>
 
-<div class="mt" style="margin-top:80px"><h3 style="font-size:26px">LS그룹은 활용 사례를 나누며 확산했습니다</h3>
-<p style="color:var(--sub);margin-top:8px;max-width:720px">LS그룹이 사내 AI인 LS GPT를 운영하며 진행한 설문과 공모전입니다. 오픈 이후 활용률을 높일 방법을 정할 때 참고해 주세요.</p></div>
+<div class="mt" style="margin-top:80px"><h3 style="font-size:26px">직원들이 더 많이 쓰게 하려면</h3>
+<p style="color:var(--sub);margin-top:8px;max-width:720px">LS그룹은 사내 AI인 LS GPT를 운영하면서 직원 설문과 공모전을 진행했습니다. 직원들은 실제 활용 사례가 가장 필요하다고 답했습니다.</p></div>
 <div class="cols2 mt-s">
-<div class="card"><h3>AI 활용률을 높이는 데 가장 필요한 것</h3>
+<div class="card"><h3>AI를 더 쓰려면 무엇이 필요할까요?</h3>
 <div class="bars">
 <div class="bar"><span>활용 사례</span><i style="width:100%"></i><b>1,047</b></div>
 <div class="bar"><span>기능, 품질 개선</span><i style="width:98.9%"></i><b>1,036</b></div>
 <div class="bar"><span>사용법 교육</span><i style="width:74.9%"></i><b>784</b></div>
-<div class="bar low"><span>KPI 등 강제화</span><i style="width:5.4%"></i><b>57</b></div></div>
-<p class="small mt-s">LS그룹 임직원 1,750명 설문, 2025년 7월, 중복 선택. 응답이 많은 3개 항목과 가장 적은 항목을 표시했습니다.</p></div>
-<div class="card"><h3>나만의 GPT 만들기 공모전</h3>
-<ul><li>예선: 두 차례 접수에 116건 참여</li><li>본선: 8개 작품을 공개하고 임직원 투표 진행</li><li>반영 비율: 임직원 투표 50, 계열사 IT팀장 투표 50</li><li>평가 기준: 범용성, 창의성, 현실성, 생산성</li></ul>
-<p class="small mt-s">본선 작품은 임직원이 직접 써 본 뒤 투표하도록 안내했습니다.</p></div>
+<div class="bar low"><span>사용 의무화</span><i style="width:5.4%"></i><b>57</b></div></div>
+<p class="small mt-s">2025년 7월 LS그룹 직원 1,750명 설문입니다. 여러 개를 고를 수 있었고, 많이 나온 답 3개와 가장 적게 나온 답을 표시했습니다. 단위는 응답 수입니다.</p></div>
+<div class="card"><h3>공모전은 이렇게 했습니다</h3>
+<ul><li>주제: 업무에 쓸 나만의 GPT 만들기</li><li>예선: 두 번에 걸쳐 116건 접수</li><li>본선: 8개 작품을 공개하고 직원이 투표</li><li>점수: 직원 투표 50%, 계열사 IT팀장 투표 50%</li><li>기준: 여러 곳에서 쓸 수 있는지, 새로운지, 실제로 되는지, 일이 빨라지는지</li></ul></div>
 </div>
 </div></section>
 
 <section id="security"><div class="wrap">
-<h2>보안 검토에서 자주 묻는 내용</h2>
-<p class="lead">정보보호, 개인정보 담당 부서의 질문에 답할 근거 문서를 함께 정리했습니다.</p>
-<table class="sec mt"><thead><tr><th style="width:27%">질문</th><th>답변</th><th style="width:24%">근거 문서</th></tr></thead><tbody>
-<tr><td><b>대화 내용이 AI 학습에 쓰이나요?</b></td><td>쓰이지 않습니다. API로 주고받은 데이터를 학습에 사용하지 않는다고 명시한 모델만 제공합니다.</td><td><a href="https://docs.wrks.ai/policies/data-security" target="_blank" rel="noopener">웍스AI 데이터 보안 정책</a></td></tr>
-<tr><td><b>데이터는 어떻게 저장되나요?</b></td><td>대화 내역은 AES-256 이상으로 암호화해 저장하고, 통신 구간은 TLS 1.3 이상으로 보호합니다. 회사 계정별로 데이터를 분리합니다.</td><td><a href="https://docs.wrks.ai/policies/data-security" target="_blank" rel="noopener">웍스AI 데이터 보안 정책</a></td></tr>
-<tr><td><b>파일은 언제 지워지나요?</b></td><td>대화에 첨부한 파일은 그 대화를 삭제할 때까지 보관합니다. 번역, 회의록 등 작업용 파일은 작업이 끝나면 원본을 즉시 삭제합니다. 일부 에이전트는 미리 알린 기간 동안 보관한 뒤 삭제합니다.</td><td><a href="https://docs.wrks.ai/policies/data-security" target="_blank" rel="noopener">웍스AI 데이터 보안 정책</a></td></tr>
-<tr><td><b>개인정보가 해외로 이전되나요?</b></td><td>해외 AI 모델과 일부 기능을 쓰면 국외 이전이 발생합니다. 관리자가 해외 모델을 차단할 수 있지만, 임베딩 등 일부 기능에서는 차단해도 이전이 발생합니다.</td><td><a href="https://docs.wrks.ai/policies/privacy" target="_blank" rel="noopener">개인정보처리방침</a></td></tr>
-<tr><td><b>품질 인증을 받았나요?</b></td><td>웍스AI v2.0이 2025년 4월 28일 소프트웨어 품질인증(GS) 1등급을 받았습니다.</td><td>GS 인증서(인증번호 25-0013)</td></tr>
-<tr><td><b>장애가 나면 어떻게 되나요?</b></td><td>월간 가용성 목표는 99.9% 이상입니다. 장애 등급별 대응 시간과 제외 항목은 협약에 정해져 있습니다.</td><td><a href="https://docs.wrks.ai/policies/sla" target="_blank" rel="noopener">서비스 수준 협약(SLA)</a></td></tr>
+<h2>보안 담당자가 자주 묻는 질문</h2>
+<p class="lead">답변과 함께 확인할 수 있는 공식 문서를 연결했습니다.</p>
+<table class="sec mt"><thead><tr><th style="width:29%">질문</th><th>답변</th><th style="width:22%">공식 문서</th></tr></thead><tbody>
+<tr><td><b>우리 대화로 AI를 학습시키나요?</b></td><td>아니요. 고객 데이터를 학습에 쓰지 않는다고 밝힌 AI만 제공합니다.</td><td><a href="https://docs.wrks.ai/policies/data-security" target="_blank" rel="noopener">데이터 보안 정책</a></td></tr>
+<tr><td><b>대화 내용은 안전하게 보관되나요?</b></td><td>대화는 암호화해서 저장하고, 주고받을 때도 암호화합니다. 다른 회사의 데이터와도 분리합니다. <span class="small">저장 AES-256 이상, 통신 TLS 1.3 이상</span></td><td><a href="https://docs.wrks.ai/policies/data-security" target="_blank" rel="noopener">데이터 보안 정책</a></td></tr>
+<tr><td><b>올린 파일은 언제 지워지나요?</b></td><td>대화에 올린 파일은 그 대화를 지울 때까지 보관합니다. 번역이나 회의록에 쓴 원본 파일은 작업이 끝나면 바로 지웁니다. 일부 에이전트는 미리 알린 기간 동안 보관한 뒤 지웁니다.</td><td><a href="https://docs.wrks.ai/policies/data-security" target="_blank" rel="noopener">데이터 보안 정책</a></td></tr>
+<tr><td><b>개인정보가 해외로 나가나요?</b></td><td>해외 AI나 일부 기능을 쓰면 해외로 전달됩니다. 관리자가 해외 AI를 막을 수 있지만, 올린 파일을 검색할 수 있게 처리하는 등 일부 기능은 막아도 해외로 전달됩니다.</td><td><a href="https://docs.wrks.ai/policies/privacy" target="_blank" rel="noopener">개인정보처리방침</a></td></tr>
+<tr><td><b>계약이 끝나면 데이터는 어떻게 되나요?</b></td><td>귀사가 요청한 데이터를 14일 안에 돌려드립니다. 받으신 것을 확인한 뒤 30일 안에 지웁니다.</td><td><a href="https://docs.wrks.ai/policies/privacy" target="_blank" rel="noopener">개인정보처리방침</a></td></tr>
+<tr><td><b>서비스에 문제가 생기면요?</b></td><td>한 달 중 99.9% 이상 정상 운영하는 것이 목표입니다. 문제의 크기에 따라 대응 시간이 정해져 있고, 일부 상황은 대상에서 제외됩니다.</td><td><a href="https://docs.wrks.ai/policies/sla" target="_blank" rel="noopener">서비스 수준 협약(SLA)</a></td></tr>
+<tr><td><b>품질 인증이 있나요?</b></td><td>네. 웍스AI v2.0이 2025년 4월 28일 GS 인증 1등급을 받았습니다. GS 인증은 소프트웨어 품질을 확인하는 국가 인증입니다.</td><td>인증번호 25-0013</td></tr>
 </tbody></table>
 </div></section>
 
 <section id="library" class="parch"><div class="wrap">
 <h2>매뉴얼과 정책 문서</h2>
-<p class="lead">매뉴얼과 정책은 개정될 수 있어 항상 최신 내용을 볼 수 있는 공식 페이지로 연결했습니다.</p>
-<div class="lib mt"><h3>이용 매뉴얼</h3><ul>
-<li><span>관리자 매뉴얼</span><span>직원 초대, 한도, 보안 설정을 맡은 관리자</span><a href="https://docs.wrks.ai/admin-guide" target="_blank" rel="noopener">페이지 열기</a></li>
-<li><span>사용자 매뉴얼</span><span>웍스AI를 처음 쓰는 직원</span><a href="https://docs.wrks.ai/user-guide" target="_blank" rel="noopener">페이지 열기</a></li>
-<li><span>나만의 에이전트 만들기</span><span>업무용 에이전트를 직접 만들 직원</span><a href="https://docs.wrks.ai/user-guide/personal-assistants" target="_blank" rel="noopener">페이지 열기</a></li></ul></div>
-
-<div class="lib"><h3>보안과 증빙</h3><ul>
-<li><span>모델 제공사별 데이터 보안 정책</span><span>OpenAI, Google, Anthropic 등 제공사별 정책</span><a href="https://docs.wrks.ai/policies/model-providers-policies" target="_blank" rel="noopener">페이지 열기</a></li>
-<li><span>개인정보처리방침</span><span>수집 항목, 위탁, 국외 이전</span><a href="https://docs.wrks.ai/policies/privacy" target="_blank" rel="noopener">페이지 열기</a></li>
-<li><span>이용약관</span><span>서비스 이용 조건</span><a href="https://docs.wrks.ai/policies/terms" target="_blank" rel="noopener">페이지 열기</a></li>
-<li><span>인공지능 윤리 및 신뢰성 정책</span><span>AI 기본법 관련 사업자 정책</span><a href="https://docs.wrks.ai/policies/trustworthy" target="_blank" rel="noopener">페이지 열기</a></li>
-<li><span>인공지능 영향평가서</span><span>공공 부문 이용을 기준으로 한 평가</span><a href="https://docs.wrks.ai/policies/impact" target="_blank" rel="noopener">페이지 열기</a></li></ul></div>
-<p class="small mt-s">LS ITC도 웍스AI를 도입할 때 사용자별 개인정보 수집 및 이용 동의서를 받았습니다. 참고가 필요하시면 문의해 주세요.</p>
+<p class="lead">누르면 웍스AI 공식 페이지가 열립니다. 항상 최신 내용을 볼 수 있습니다.</p>
+<div class="lib mt"><h3>사용 방법</h3><ul>
+<li><span>관리자 매뉴얼</span><span>직원 초대, 한도, 보안 설정 방법</span><a href="https://docs.wrks.ai/admin-guide" target="_blank" rel="noopener">페이지 열기</a></li>
+<li><span>사용자 매뉴얼</span><span>처음 쓰는 직원을 위한 사용법</span><a href="https://docs.wrks.ai/user-guide" target="_blank" rel="noopener">페이지 열기</a></li>
+<li><span>나만의 에이전트 만들기</span><span>내 업무에 맞는 AI 도우미 만드는 법</span><a href="https://docs.wrks.ai/user-guide/personal-assistants" target="_blank" rel="noopener">페이지 열기</a></li></ul></div>
+<div class="lib"><h3>보안과 정책</h3><ul>
+<li><span>데이터 보안 정책</span><span>대화와 파일을 보관하고 지우는 방법</span><a href="https://docs.wrks.ai/policies/data-security" target="_blank" rel="noopener">페이지 열기</a></li>
+<li><span>AI 회사별 데이터 보안 정책</span><span>OpenAI, Google, Anthropic 등 회사별 정책</span><a href="https://docs.wrks.ai/policies/model-providers-policies" target="_blank" rel="noopener">페이지 열기</a></li>
+<li><span>개인정보처리방침</span><span>어떤 개인정보를 어떻게 다루는지</span><a href="https://docs.wrks.ai/policies/privacy" target="_blank" rel="noopener">페이지 열기</a></li>
+<li><span>서비스 수준 협약(SLA)</span><span>장애 대응 시간과 보상 기준</span><a href="https://docs.wrks.ai/policies/sla" target="_blank" rel="noopener">페이지 열기</a></li>
+<li><span>이용약관</span><span>서비스를 쓸 때 지켜야 할 조건</span><a href="https://docs.wrks.ai/policies/terms" target="_blank" rel="noopener">페이지 열기</a></li>
+<li><span>인공지능 윤리 및 신뢰성 정책</span><span>AI를 안전하게 운영하기 위한 원칙</span><a href="https://docs.wrks.ai/policies/trustworthy" target="_blank" rel="noopener">페이지 열기</a></li>
+<li><span>인공지능 영향평가서</span><span>공공기관 이용을 기준으로 위험을 살펴본 문서</span><a href="https://docs.wrks.ai/policies/impact" target="_blank" rel="noopener">페이지 열기</a></li></ul></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
 <h2>자주 묻는 질문</h2>
 <div class="mt">
-<details><summary>조직도를 연동하지 않으면 못 쓰는 기능이 있나요?</summary><p>AI 대화와 에이전트는 그대로 쓸 수 있습니다. 다만 직원에게 부서 정보가 없으면 팀 에이전트 메뉴가 보이지 않습니다. API 연동 대신 CSV 파일로 부서를 등록해도 부서 단위 공유를 쓸 수 있습니다.</p></details>
-<details><summary>조직도 API로 직원 계정도 만들 수 있나요?</summary><p>만들 수 없습니다. API는 부서와 사용자 정보를 갱신하는 용도입니다. 계정은 초대, CSV 일괄 등록, 또는 회사 계정 로그인(SSO)으로 처음 접속할 때 만들어집니다.</p></details>
-<details><summary>회사 계정으로 로그인하게 할 수 있나요?</summary><p>가능합니다. Microsoft Entra ID를 쓰는 회사는 회사 이메일 도메인을 등록해 연결합니다. 자체 그룹웨어와 연결할 때는 그룹웨어 쪽 개발이 필요합니다. 자세한 방법은 <a href="https://docs.wrks.ai/admin-guide/integrations/sso" target="_blank" rel="noopener">로그인 연동 안내</a>를 확인해 주세요.</p></details>
-<details><summary>부가서비스는 나중에 켜거나 끌 수 있나요?</summary><p>관리자 화면에서 켜고 끌 수 있습니다. 켜 둔 날짜만큼 계산해 월 청구서에 합산합니다.</p></details>
-<details><summary>사용 한도를 넘으면 어떻게 되나요?</summary><p>사용자별 한도를 넘으면 그 직원만, 월 전체 한도를 넘으면 구성원 전체의 이용이 차단됩니다. 대용량 파일처럼 한 번에 많은 양을 처리하는 작업은 진행 도중 한도를 조금 넘길 수 있습니다.</p></details>
+<details><summary>계약은 누구와 하나요?</summary><p>LS ITC와 합니다. 웍스AI는 주식회사 AI3가 만든 제품이고, LS ITC가 총판으로 공급합니다. 청구서와 세금계산서도 LS ITC가 보내 드립니다.</p></details>
+<details><summary>조직도를 연동하지 않아도 되나요?</summary><p>네. AI 대화와 에이전트는 그대로 쓸 수 있습니다. 다만 직원에게 부서 정보가 없으면 팀 에이전트 메뉴가 보이지 않습니다. 팀 단위로 나눠 쓰고 싶을 때 파일로 부서를 등록하거나 조직도를 연동하세요.</p></details>
+<details><summary>조직도를 연동하면 직원 계정도 자동으로 만들어지나요?</summary><p>아니요. 조직도 연동은 부서와 직원 정보를 최신으로 맞추는 기능입니다. 계정은 초대 메일로 가입하거나, 관리자가 명단 파일로 등록하거나, 회사 계정으로 처음 로그인할 때 만들어집니다.</p></details>
+<details><summary>회사 계정으로 로그인할 수 있나요?</summary><p>네. Microsoft 회사 계정(Entra ID)을 쓰면 회사 이메일 주소를 등록해 연결합니다. 자체 그룹웨어와 연결하려면 귀사 쪽 개발이 필요합니다. <a href="https://docs.wrks.ai/admin-guide/integrations/sso" target="_blank" rel="noopener">로그인 연동 안내</a>에서 방법을 볼 수 있습니다.</p></details>
+<details><summary>유료 기능은 나중에 켜거나 끌 수 있나요?</summary><p>네. 관리자 화면에서 언제든 켜고 끌 수 있습니다. 켜 둔 날만 계산해서 월 청구서에 더합니다.</p></details>
+<details><summary>접속 통제를 켤 때 주의할 점이 있나요?</summary><p>접속을 허용할 인터넷 주소(IP)를 등록할 때 관리자가 지금 쓰는 주소를 가장 먼저 넣으세요. 등록하지 않으면 관리자도 접속할 수 없습니다.</p></details>
+<details><summary>사용 한도를 넘으면 어떻게 되나요?</summary><p>직원별 한도를 넘으면 그 직원만, 회사 전체 한도를 넘으면 모든 직원이 쓸 수 없게 됩니다. 큰 파일을 한 번에 처리하면 한도를 조금 넘을 수 있습니다.</p></details>
 </div>
 </div></section>
 
 <section class="dark" id="contact"><div class="wrap" style="text-align:center">
-<h2>진행 중 궁금한 점이 있으면 알려 주세요</h2>
-<p class="lead" style="margin:16px auto 28px">계약, 결제, 연동 관련 문의는 안내 메일에 회신하시거나 아래 주소로 보내 주세요.</p>
+<h2>궁금한 점은 편하게 물어보세요</h2>
+<p class="lead" style="margin:16px auto 28px">받으신 메일에 답장하거나 아래 주소로 보내 주세요.</p>
 <a class="pill" href="mailto:enterprise@lsitc.com?subject=%EC%9B%8D%EC%8A%A4AI%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">enterprise@lsitc.com</a>
 </div></section>
 </main>
@@ -362,12 +383,12 @@ $('#tier').addEventListener('change',calc);$('#addons').addEventListener('change
 var btns=$$('#tree button');
 function pick(b){var li=b.parentNode,sub=$$('button',li).slice(1);
 btns.forEach(function(x){x.classList.toggle('on',li.contains(x));x.setAttribute('aria-pressed',x===b)});
-$('#orgmsg').textContent=sub.length?b.textContent+'에 공유하면 하위 조직 '+sub.length+'곳도 함께 이용합니다.':b.textContent+'에 공유하면 '+b.textContent+'만 이용합니다.'}
+$('#orgmsg').textContent=sub.length?b.textContent+'에 나눠 주면 아래 조직 '+sub.length+'곳도 함께 쓸 수 있습니다.':b.textContent+'에 나눠 주면 '+b.textContent+'만 쓸 수 있습니다.'}
 btns.forEach(function(b){b.addEventListener('click',function(){pick(b)})});pick(btns[1]);
 
-var KEY='wrksai-onboarding-v1',boxes=$$('#checks input');
+var KEY='wrksai-onboarding-v2',boxes=$$('#checks input');
 try{var sv=JSON.parse(localStorage.getItem(KEY)||'[]');boxes.forEach(function(b,i){b.checked=!!sv[i]})}catch(e){}
-function cnt(){var n=boxes.filter(function(b){return b.checked}).length;$('#count').textContent=boxes.length+'개 중 '+n+'개 완료'}
+function cnt(){var n=boxes.filter(function(b){return b.checked}).length;$('#count').textContent=boxes.length+'개 중 '+n+'개 끝냈습니다'}
 function save(){cnt();try{localStorage.setItem(KEY,JSON.stringify(boxes.map(function(b){return b.checked?1:0})))}catch(e){}}
 $('#checks').addEventListener('change',save);$('#reset').addEventListener('click',function(){boxes.forEach(function(b){b.checked=false});save()});cnt();
 
