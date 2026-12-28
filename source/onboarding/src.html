@@ -172,7 +172,7 @@ nav b{margin-right:10px}
 <div class="cta"><a class="pill" href="#contract">1단계부터 보기</a><a class="pill ghost" href="#open">할 일 목록 보기</a></div>
 <ol class="steps">
 <li><div class="n"><span>1단계</span></div><h3><a href="#contract">계약하기</a></h3><p>계약서를 확인하고 사업자등록증을 보내 주세요.</p></li>
-<li><div class="n"><span>2단계</span></div><h3><a href="#billing">요금 확인하기</a></h3><p>쓴 만큼 다음 달에 냅니다. 초기 세팅비는 없습니다.</p></li>
+<li><div class="n"><span>2단계</span></div><h3><a href="#billing">요금 확인하기</a></h3><p>시작일을 정하고 쓴 만큼만 냅니다. 초기 세팅비는 없습니다.</p></li>
 <li><div class="n"><span>3단계</span></div><h3><a href="#org">직원 등록하기</a></h3><p>사용 한도를 정하고 직원을 초대합니다.</p></li>
 <li><div class="n"><span>4단계</span></div><h3><a href="#open">사용 시작하기</a></h3><p>사내 이용 규칙을 알리고 전 직원이 쓰기 시작합니다.</p></li>
 </ol>
@@ -193,9 +193,9 @@ nav b{margin-right:10px}
 <div class="card mailbox"><h3>계약서의 주요 내용입니다</h3>
 <ul><li><b>계약 기간:</b> 서명한 날부터 1년입니다. 따로 알리지 않으면 같은 조건으로 자동 연장됩니다.</li>
 <li><b>그만둘 때:</b> 계약이 끝나는 날의 30일 전까지 서면으로 알려 주세요.</li>
-<li><b>요금:</b> 매달 1일부터 말일까지 쓴 만큼 계산합니다. 부가세는 별도입니다.</li>
-<li><b>내는 날:</b> 청구서를 받은 날부터 15일 안에 내면 됩니다.</li>
-<li><b>늦게 내면:</b> 15일 이상 밀리면 서비스가 중단될 수 있고, 밀린 금액에 연 6% 이자가 붙습니다.</li>
+<li><b>요금:</b> 정한 시작일부터 쓴 만큼 계산합니다. 매달 1일부터 말일까지를 한 달로 보고, 부가세는 별도입니다.</li>
+<li><b>내는 날:</b> 세금계산서를 발행한 달의 다음 달 말일까지 계좌로 입금합니다.</li>
+<li><b>늦게 내면:</b> 내는 날에서 15일 이상 밀리면 서비스가 중단될 수 있고, 밀린 금액에 연 6% 이자가 붙습니다.</li>
 <li><b>책임지지 않는 문제:</b> AI 회사의 오류, 귀사의 네트워크 문제나 사용 실수, 천재지변으로 생긴 문제입니다.</li></ul>
 <p class="small mt-s">표준 계약서 기준으로 쉽게 풀어 쓴 내용입니다. 정확한 내용은 귀사와 맺은 최종 계약서를 따릅니다. 개인정보 처리위탁처럼 추가할 조항이 있으면 답장에 적어 주세요.</p></div>
 <div class="card mailbox"><div class="top"><h3>답장할 때 이 양식을 쓰세요</h3><button class="pill ghost" id="copy" type="button">양식 복사</button></div>
@@ -207,7 +207,7 @@ nav b{margin-right:10px}
 1. 계약서에서 바꿀 내용: (없음 / 바꿀 내용)
 2. 사업자등록증: 첨부
 3. 세금계산서 받을 이메일:
-4. 사용을 시작하고 싶은 날짜:
+4. 요금 계산을 시작할 날짜:
 5. 사용할 직원 수:
 6. 추가할 유료 기능: (없음 / 기능 이름)
 7. 조직도 연동: (지금 함께 / 나중에)
@@ -217,14 +217,16 @@ nav b{margin-right:10px}
 
 <section id="billing"><div class="wrap">
 <h2>2단계. 요금 확인하기</h2>
-<p class="lead">웍스AI는 쓴 만큼만 냅니다. 이번 달에 쓴 요금은 다음 달 중순에 알려 드립니다.</p>
+<p class="lead">웍스AI는 쓴 만큼만 냅니다. 요금은 귀사와 함께 정한 시작일부터 계산합니다.</p>
 <ol class="time mt">
-<li><div class="when">11월에 사용</div><p>직원들이 웍스AI를 씁니다.</p></li>
-<li><div class="when">12월 중순에 청구서</div><p>11월에 쓴 요금과 추가 기능 요금을 함께 알려 드립니다.</p></li>
-<li><div class="when">금액 확인</div><p>청구서를 보고 맞는지 알려 주세요.</p></li>
-<li><div class="when">세금계산서와 입금</div><p>세금계산서를 보내 드립니다. 청구서를 받은 날부터 15일 안에 통장 사본의 계좌로 입금해 주세요.</p></li>
+<li><div class="when">시작일 정하기</div><p>요금 계산을 시작할 날짜를 정합니다. 예를 들어 11월 1일로 정합니다.</p></li>
+<li><div class="when">11월에 사용</div><p>시작일부터 쓴 만큼 요금을 계산합니다.</p></li>
+<li><div class="when">12월에 계산서 받기</div><p>11월 사용 내역과 세금계산서를 함께 보내 드립니다. 추가 기능 요금도 들어 있습니다.</p></li>
+<li><div class="when">1월 말까지 입금</div><p>계산서를 발행한 달의 다음 달 말일까지 통장 사본의 계좌로 입금해 주세요.</p></li>
 </ol>
-<div class="card" style="margin-top:44px"><h3>초기 세팅비 30만 원은 받지 않습니다</h3><p style="margin-top:8px">웍스AI 공식 요금표에는 처음 한 번 내는 세팅비 30만 원이 있습니다. LS ITC와 계약하면 이 비용이 면제됩니다.</p>
+<p class="small" style="margin-top:28px">사용 내역이 맞지 않으면 바로 알려 주세요.</p>
+<div class="card" style="margin-top:44px"><h3>시범 사용(PoC) 때 쓰던 계정은 그대로 씁니다</h3><p style="margin-top:8px">계정과 직접 만든 에이전트가 그대로 유지됩니다. 다시 만들 필요가 없습니다.</p></div>
+<div class="card" style="margin-top:20px"><h3>초기 세팅비 30만 원은 받지 않습니다</h3><p style="margin-top:8px">웍스AI 공식 요금표에는 처음 한 번 내는 세팅비 30만 원이 있습니다. LS ITC와 계약하면 이 비용이 면제됩니다.</p>
 <p class="mt-s">AI 종류마다 요금이 다릅니다. 자세한 금액은 <a href="https://docs.wrks.ai/pricing" target="_blank" rel="noopener">공식 요금표</a>에서 볼 수 있습니다.</p></div>
 
 <div class="calc" style="margin-top:72px">
@@ -290,7 +292,8 @@ nav b{margin-right:10px}
 <li><label><input type="checkbox"><span>사업자등록증 보내기</span></label></li>
 <li><label><input type="checkbox"><span>계약 완료하기</span></label></li></ul></div>
 <div class="card"><h3>재무 담당자</h3><ul>
-<li><label><input type="checkbox"><span>매달 청구서를 확인할 사람 정하기</span></label></li>
+<li><label><input type="checkbox"><span>매달 사용 내역을 확인할 사람 정하기</span></label></li>
+<li><label><input type="checkbox"><span>요금 계산을 시작할 날짜 정하기</span></label></li>
 <li><label><input type="checkbox"><span>세금계산서 받을 이메일 알려 주기</span></label></li>
 <li><label><input type="checkbox"><span>한 달 예산과 직원별 한도 금액 정하기</span></label></li></ul></div>
 <div class="card"><h3>IT, 보안 담당자</h3><ul>
@@ -359,13 +362,14 @@ nav b{margin-right:10px}
 <section id="faq"><div class="wrap">
 <h2>자주 묻는 질문</h2>
 <div class="mt">
-<details><summary>계약은 누구와 하나요?</summary><p>LS ITC와 합니다. 웍스AI는 주식회사 AI3가 만든 제품이고, LS ITC가 공식 파트너로 공급합니다. 청구서와 세금계산서도 LS ITC가 보내 드립니다.</p></details>
+<details><summary>계약은 누구와 하나요?</summary><p>LS ITC와 합니다. 웍스AI는 주식회사 AI3가 만든 제품이고, LS ITC가 공식 파트너로 공급합니다. 사용 내역과 세금계산서도 LS ITC가 보내 드립니다.</p></details>
+<details><summary>시범 사용(PoC) 때 만든 계정과 에이전트를 계속 쓸 수 있나요?</summary><p>네. 계정과 에이전트가 그대로 유지됩니다. 요금은 귀사와 정한 시작일부터 계산합니다.</p></details>
 <details><summary>계약을 그만두고 싶으면 어떻게 하나요?</summary><p>계약이 끝나는 날의 30일 전까지 LS ITC에 서면으로 알려 주세요. 알리지 않으면 같은 조건으로 자동 연장됩니다.</p></details>
 <details><summary>웍스AI로 만든 결과물은 누구 것인가요?</summary><p>귀사의 것입니다. 다만 다른 사람의 저작권 같은 권리를 침해하지 않도록 확인해 주세요. 문제가 생기면 귀사가 책임집니다.</p></details>
 <details><summary>조직도를 연동하지 않아도 되나요?</summary><p>네. AI 대화와 에이전트는 그대로 쓸 수 있습니다. 다만 직원에게 부서 정보가 없으면 팀 에이전트 메뉴가 보이지 않습니다. 팀 단위로 나눠 쓰고 싶을 때 파일로 부서를 등록하거나 조직도를 연동하세요.</p></details>
 <details><summary>조직도를 연동하면 직원 계정도 자동으로 만들어지나요?</summary><p>아니요. 조직도 연동은 부서와 직원 정보를 최신으로 맞추는 기능입니다. 계정은 초대 메일로 가입하거나, 관리자가 명단 파일로 등록하거나, 회사 계정으로 처음 로그인할 때 만들어집니다.</p></details>
 <details><summary>회사 계정으로 로그인할 수 있나요?</summary><p>네. Microsoft 회사 계정(Entra ID)을 쓰면 회사 이메일 주소를 등록해 연결합니다. 자체 그룹웨어와 연결하려면 귀사 쪽 개발이 필요합니다. <a href="https://docs.wrks.ai/admin-guide/integrations/sso" target="_blank" rel="noopener">로그인 연동 안내</a>에서 방법을 볼 수 있습니다.</p></details>
-<details><summary>유료 기능은 나중에 켜거나 끌 수 있나요?</summary><p>네. 관리자 화면에서 언제든 켜고 끌 수 있습니다. 켜 둔 날만 계산해서 월 청구서에 더합니다.</p></details>
+<details><summary>유료 기능은 나중에 켜거나 끌 수 있나요?</summary><p>네. 관리자 화면에서 언제든 켜고 끌 수 있습니다. 켜 둔 날만 계산해서 그달 요금에 더합니다.</p></details>
 <details><summary>접속 통제를 켤 때 주의할 점이 있나요?</summary><p>접속을 허용할 인터넷 주소(IP)를 등록할 때 관리자가 지금 쓰는 주소를 가장 먼저 넣으세요. 등록하지 않으면 관리자도 접속할 수 없습니다.</p></details>
 <details><summary>사용 한도를 넘으면 어떻게 되나요?</summary><p>직원별 한도를 넘으면 그 직원만, 회사 전체 한도를 넘으면 모든 직원이 쓸 수 없게 됩니다. 큰 파일을 한 번에 처리하면 한도를 조금 넘을 수 있습니다.</p></details>
 </div>
@@ -393,7 +397,7 @@ btns.forEach(function(x){x.classList.toggle('on',li.contains(x));x.setAttribute(
 $('#orgmsg').textContent=sub.length?b.textContent+'에 나눠 주면 아래 조직 '+sub.length+'곳도 함께 쓸 수 있습니다.':b.textContent+'에 나눠 주면 '+b.textContent+'만 쓸 수 있습니다.'}
 btns.forEach(function(b){b.addEventListener('click',function(){pick(b)})});pick(btns[1]);
 
-var KEY='wrksai-onboarding-v2',boxes=$$('#checks input');
+var KEY='wrksai-onboarding-v3',boxes=$$('#checks input');
 try{var sv=JSON.parse(localStorage.getItem(KEY)||'[]');boxes.forEach(function(b,i){b.checked=!!sv[i]})}catch(e){}
 function cnt(){var n=boxes.filter(function(b){return b.checked}).length;$('#count').textContent=boxes.length+'개 중 '+n+'개 끝냈습니다'}
 function save(){cnt();try{localStorage.setItem(KEY,JSON.stringify(boxes.map(function(b){return b.checked?1:0})))}catch(e){}}
